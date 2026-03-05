@@ -1,0 +1,24 @@
+# datasets
+*.parquet
+data/
+dataset/
+
+# model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# logs
+logs/
+*.log
+
+# OS
+.DS_Store
+
+# optional (if you later add slides/pdfs)
+*.pdf
